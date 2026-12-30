@@ -8,4 +8,4 @@ This repo provides examples of dynamic systems and AI/ML and application to the 
 ## Navier Stokes millenium prize 
 
 * singularities in navier stokes
-* 
+* link 
